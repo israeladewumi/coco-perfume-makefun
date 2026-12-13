@@ -1,8 +1,8 @@
 # Citrus Over Silk - Coco Mademoiselle inspired-by perfume recipe
 
 [![Bounty](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/competitions/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
-[![Rank](https://make.fun/badge/israeladewumi/coco-perfume-makefun/rank.svg)](https://make.fun/competitions/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
-[![Reward](https://make.fun/badge/israeladewumi/coco-perfume-makefun/reward.svg)](https://make.fun/competitions/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![Rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/israeladewumi/coco-perfume-makefun/rank.svg)](https://make.fun/competitions/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![Reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/israeladewumi/coco-perfume-makefun/reward.svg)](https://make.fun/competitions/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
 Entry for The Coco Mademoiselle Copycat Perfume Recipe Contest on make.fun.
 `main.py` deterministically writes the pinned recipe below to
